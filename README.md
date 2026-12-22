@@ -4,7 +4,7 @@ A Python-based **News Search & Analytics Dashboard** built with Streamlit and po
 
 ## 🌐 Live Demo
 
-🚀 **Try NewsHub Online:** [Coming Soon – Deploy with Streamlit Community Cloud](https://share.streamlit.io/)
+🚀 **Try NewsHub Online:** [https://newsapp-news-dashboard.streamlit.app/](https://newsapp-news-dashboard.streamlit.app/))
 
 ## 📸 Application Preview
 
